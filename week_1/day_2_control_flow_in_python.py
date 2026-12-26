@@ -1,11 +1,26 @@
 # Control flow in python
+
+
+# Example 5
+# Break and continue 
+# for i in range(25):
+#     if(i==10):
+#         break;
+#     print(i);
+
+for i in range(26):
+    if(i==10):
+        continue;
+    print(i);
+
+
 #Example 4
 # While Loop 
 # counter application / program 
-count = 5
-while count > 0:
-    print(count);
-    count = count - 1
+# count = 5
+# while count > 0:
+#     print(count);
+#     count = count - 1
 
 
 # Example 3
